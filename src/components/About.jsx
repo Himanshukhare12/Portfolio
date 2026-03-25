@@ -22,7 +22,7 @@ export default function About() {
             </p>
 
             <p className="text-base md:text-lg text-secondary-600 dark:text-secondary-300 leading-relaxed">
-              I specialize in <span className="font-semibold text-accent-600 dark:text-accent-400">React.js</span>, <span className="font-semibold text-accent-600 dark:text-accent-400">Node.js</span>, and <span className="font-semibold text-accent-600 dark:text-accent-400">Express.js</span>, with a strong foundation in Java and C++. My competitive programming journey includes solving 1000+ DSA problems and achieving a 1700+ rating on LeetCode.
+              I specialize in <span className="font-semibold text-accent-600 dark:text-accent-400">React.js</span>, <span className="font-semibold text-accent-600 dark:text-accent-400">Node.js</span>, and <span className="font-semibold text-accent-600 dark:text-accent-400">Express.js</span>, with a strong foundation in Java and C++. My competitive programming journey includes solving 1000+ DSA problems and achieving a 1848 (Knight) rating on LeetCode.
             </p>
           </div>
 
@@ -74,7 +74,7 @@ export default function About() {
     };
     private String[] achievements = {
         "2nd place in Code Quest by GDG",
-        "1800+ rating on LeetCode",
+        "1848 (Knight) rating on LeetCode",
         "1000+ Problems Solved",
         "Multiple full-stack projects"
     };
