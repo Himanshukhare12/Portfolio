@@ -7,7 +7,7 @@ const educationData = [
     location: "Indore, Madhya Pradesh",
     duration: "2023 – 2027",
     description: "Currently pursuing a B.E. in Computer Science with focus on software development, algorithms, and data structures. Active in coding competitions and technical events.",
-    highlight: "CGPA: 8.2/10",
+    highlight: "CGPA: 8.4/10",
     status: "current",
     coursework: [
       "Data Structures & Algorithms",
@@ -37,7 +37,7 @@ const educationData = [
     location: "India",
     duration: "2019 – 2020",
     description: "Completed secondary education with distinction in Mathematics and Science. Built fundamental knowledge in core subjects.",
-    highlight: "Percentage: 85%",
+    highlight: "Percentage: 86%",
     status: "completed",
     coursework: [
       "Mathematics & Statistics",
