@@ -176,7 +176,7 @@ export default function Hero() {
             </a>
             
             <a
-              href="/Resume.pdf"
+              href="/Himanshu_Khare_Resume.pdf"
               target="_blank"
               rel="noopener noreferrer"
               className="professional-button-secondary group px-8 py-4 text-lg"
